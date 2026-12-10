@@ -32,6 +32,7 @@ Tools that generate a complete frontend, backend, and data model from natural-la
 - [Lovable](https://lovable.dev) — AI builder that generates full-stack web apps from natural-language prompts, producing a React and TypeScript frontend with a backend, database, auth, and hosting.
 - [Marblism](https://ai.marblism.com) — AI builder that generates full-stack web apps from prompts.
 - [Mocha](https://getmocha.com) — AI builder that generates full-stack web apps with UI, backend, auth, database, and payments from text or images, with one-click publish and code export.
+- [PeerMake](https://peermake.app) — Builds, tests in a real browser and hosts web apps from a plain description or a coding agent connected over MCP, with a private SQL database per app.
 - [Playcode](https://playcode.io/ai-website-builder) — Prompt-to-production app builder where Playcode AI builds the interface, backend, and data model, then Playcode Cloud runs it with hosting, a database, and HTTPS.
 - [Replit Agent](https://replit.com/products/agent) — AI agent inside the Replit cloud IDE that writes code, installs dependencies, provisions a database, and deploys apps from prompts.
 - [Softgen](https://softgen.ai) — Conversational builder that generates full-stack Next.js apps with Firebase or Supabase, including auth, database, payments, and hosting.
